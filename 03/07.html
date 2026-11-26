@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Functions</title>
+
+
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 24px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* 
+        #msgbox {
+            border: solid;
+            padding: 12px 24px;
+            border-radius: 8px;
+            background-color: #cdf0cd;
+            font-size: 24px;
+            color: rgb(6, 48, 6);
+            box-shadow: 5px 5px 5px #333;
+        } */
+        /* #msgbox {
+            border: solid;
+            padding: 12px 24px;
+            border-radius: 8px;
+            background-color: #f0cdcd;
+            font-size: 24px;
+            color: rgb(44, 3, 3);
+            box-shadow: 5px 5px 5px #333;
+        } */
+        /* #msgbox {
+            border: solid;
+            padding: 12px 24px;
+            border-radius: 8px;
+            background-color: #f0e8cd;
+            font-size: 24px;
+            color: rgb(44, 33, 3);
+            box-shadow: 5px 5px 5px #333;
+        } */
+    </style>
+
+    <div id="msgbox"></div>
+
+    <div>
+        <button onclick="successAlert()">Success</button>
+        <button onclick="errorAlert()">Error</button>
+        <button onclick="warningAlert()">Warning</button>
+    </div>
+
+    <script>
+
+        function generalAlert() {
+            msgbox.style.border = `solid`;
+            msgbox.style.padding = `12px 24px`;
+            msgbox.style.borderRadius = `8px`;
+            msgbox.style.fontSize = `24px`;
+            msgbox.style.boxShadow = `5px 5px 5px #333`;
+        }
+
+        function successAlert() {
+            generalAlert();
+
+            msgbox.style.backgroundColor = `#cdf0cd`;
+            msgbox.style.color = `rgb(6, 48, 6)`;
+            msgbox.innerText = `Data saved successfully!`;
+        }
+        
+        function errorAlert() {
+            generalAlert();
+            
+            msgbox.style.backgroundColor = `#f0cdcd`;
+            msgbox.style.color = `rgb(44, 3, 3)`;
+            msgbox.innerText = `Something went wrong, please trya again later!!!`;
+        }
+        
+        function warningAlert() {
+            generalAlert();
+            
+            msgbox.style.backgroundColor = `#f0e8cd`;
+            msgbox.style.color = `rgb(44, 33, 3)`;
+            msgbox.innerText = `Some content not found in the server, please refer to the provider!!!`;
+        }
+    </script>
+</body>
+
+</html>

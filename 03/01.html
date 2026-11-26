@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JS </title>
+    <title>JS Functions</title>
 
 
 </head>
@@ -59,15 +59,39 @@
 
     <div>
         <button onclick="successAlert()">Success</button>
-        <button onclick="">Error</button>
-        <button onclick="">Warning</button>
+        <button onclick="errorAlert()">Error</button>
+        <button onclick="warningAlert()">Warning</button>
     </div>
 
     <script>
 
-        function successAlert() {
+        function generalAlert() {
             msgbox.style.border = `solid`;
             msgbox.style.padding = `12px 24px`;
+            msgbox.style.borderRadius = `8px`;
+            msgbox.style.fontSize = `24px`;
+            msgbox.style.boxShadow = `5px 5px 5px #333`;
+        }
+
+        function successAlert() {
+            generalAlert();
+
+            msgbox.style.backgroundColor = `#cdf0cd`;
+            msgbox.style.color = `rgb(6, 48, 6)`;
+        }
+
+        function errorAlert() {
+            generalAlert();
+
+            msgbox.style.backgroundColor = `#f0cdcd`;
+            msgbox.style.color = `rgb(44, 3, 3)`;
+        }
+
+        function warningAlert() {
+            generalAlert();
+
+            msgbox.style.backgroundColor = `#f0e8cd`;
+            msgbox.style.color = `rgb(44, 33, 3)`;
         }
     </script>
 </body>
