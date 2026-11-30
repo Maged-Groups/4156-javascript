@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Functions</title>
+</head>
+
+<body>
+
+    <h1 id="pageTitle"></h1>
+
+
+    <script>
+        const sum = function (n1, n2) {
+            return n1 + n2;
+        }
+        const sub = function (n1, n2) {
+            return n1 - n2;
+        }
+        const multu = function (n1, n2) {
+            return n1 * n2;
+        }
+        const div = function (n1, n2) {
+            return n1 / n2;
+        }
+
+
+
+        const mod = function (n1, n2) {
+            return n1 % n2;
+        }
+        const pow = function (n1, n2) {
+            return n1 ** n2;
+        }
+        const sqr = function (n) {
+            return n * 2;
+        }
+        const half = function (n) {
+            return n / 2;
+        }
+
+        const sumA = (n1, n2) => n1 + n2;
+
+        const subA = (n1, n2) => n1 - n2;
+
+        const multuA = (n1, n2) => n1 * n2;
+
+        const divA = (n1, n2) => n1 / n2;
+
+        const modA = (n1, n2) => n1 % n2;
+
+        const powA = (n1, n2) => n1 ** n2;
+
+        const sqrA = n => n * 2;
+
+        const halfA = n => n / 2;
+
+        const titleCase = text => {
+            const trimmed = text.trim();
+            const titleArr = trimmed.split(' ');
+
+            const joinned = titleArr.join(' ');
+            console.log(joinned)
+        }
+
+        const res1 = titleCase(' The tale of 2 cites   ');
+
+        // pageTitle.innerText = res1
+
+    </script>
+</body>
+
+</html>

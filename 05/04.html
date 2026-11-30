@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>img src</title>
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 24px;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+
+        }
+
+        .img-container {
+            max-width: 400px;
+            height: 400px;
+            margin: auto;
+            border: 2px solid;
+            padding: 12px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        #changes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 24px;
+        }
+
+        button {
+            padding: 8px 12px;
+            border: none;
+
+        }
+    </style>
+
+    <div class="img-container">
+        <img src="" alt="" id="myimg">
+    </div>
+
+    <div id="changes">Changes = 0</div>
+
+
+    <div class="row">
+        <button onclick="changeImg(1)">1</button>
+        <button onclick="changeImg(2)">2</button>
+    </div>
+
+    <script>
+
+        let myChanges = 0;
+
+        const changeImg = num => {
+            console.log(myimg.src = `imgs/image${num}.png`);
+
+            myChanges++;
+
+            changes.innerText = `Changes = ${myChanges}`
+        }
+
+    </script>
+
+</body>
+
+</html>

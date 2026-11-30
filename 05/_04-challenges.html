@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        'use strict';
+
+        const calculateDiscount = function (price) {
+            return price * 0.9
+        }
+
+        const mobile = calculateDiscount(10000);
+        console.log(mobile)
+        const powerbank = calculateDiscount(1000);
+        console.log(powerbank)
+
+        console.log('mobile', mobile)
+        console.log('powerbank', powerbank)
+
+
+        const calculateTax = function (price) {
+            return price * 1.14
+        }
+
+        const withTax = console.log(calculateTax(1000))
+
+        const calculateAverage = function (a, b, c) {
+            return (a + b + c) / 3
+        }
+
+        const avg = console.log(calculateAverage(5, 10, 15))
+
+
+        const convertToHours = function (minutes) {
+            const hoursPortion = Math.floor(minutes / 60)
+            const minutesPortion = minutes % 60
+            // return hoursPortion + 'h and ' + minutesPortion + ' minutes' 
+            return `${hoursPortion}h and ${minutesPortion} minutes`
+        }
+
+        const time = console.log(convertToHours(150))
+
+        const calculateSalary = function (basicSalary) {
+            const bonus = basicSalary * 0.15
+            const deductions = basicSalary * 0.05
+            return basicSalary + bonus - deductions
+        }
+
+        const paycheck = console.log(calculateSalary(10000))
+
+        const calculatePerimeter = function (l, w) {
+            return (l + w) * 2
+        }
+
+        const perimeter = console.log(calculatePerimeter(10, 5))
+
+        const formatFullName = function (first, last) {
+            const firstTrimmed = first.trim()
+            const lastTrimmed = last.trim()
+            return firstTrimmed.toUpperCase() + " " + lastTrimmed.toUpperCase()
+        }
+
+        const person = console.log(formatFullName("  john  ", "  doe  "))
+
+
+        const convertTemperature = function (celcius) {
+            return celcius * (9 / 5) + 32 + "F"
+        }
+
+        const temperature = console.log(convertTemperature(25))
+
+
+        const generateProductCode = (name, id) => {
+            const code = name.trim().replace(" ", "-").toUpperCase();
+            return code + "-" + id;
+        }
+
+        const product = console.log(generateProductCode("  gaming mouse  ", 105))
+
+
+        const CalculateToHours = (totalMinutes) => {
+            const minutes = totalMinutes % 60;
+            console.log('minutes', minutes)
+            const hours = (totalMinutes - minutes) / 60;
+            console.log('hours', hours)
+            return `${hours} hours and ${minutes} minutes`
+        };
+
+        console.log(CalculateToHours(121))
+
+        const formatFullNameShort = (firstName, lastName) => {
+            return `${firstName.trim()} ${lastName.trim()}`.toUpperCase();
+        }
+
+        console.log(formatFullNameShort("  Peter ", " Ayman "))
+
+
+        const generateProductCodeSimple = (Name, Id) => {
+            return `${Name.trim().toUpperCase()}-${Id}`.replaceAll(" ", "-");
+        }
+
+        console.log(generateProductCodeSimple("  Gaming mouse ", 105))
+    </script>
+
+</body>
+
+</html>
