@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+
+<body>
+
+    <script>
+        const prices = [100, 200, 300, 400, 500, 900, 1500];
+        // [110, 220, 330, 440, 550, 990, 1650]
+        const increasePrice = price => Math.round(price * 1.1);
+
+
+        const newPrices = prices.map(increasePrice);
+
+        console.log(newPrices)
+
+        // const newPrice = increasePrice(500)
+        // console.log(newPrice);
+
+
+    </script>
+
+</body>
+
+</html>
