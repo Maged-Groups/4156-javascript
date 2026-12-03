@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+
+
+    <!-- <div id="carsBox"></div> -->
+    <label for="">Select your Car</label>
+    <select name="" id="carsBox"> </select>
+
+    <script>
+        const cars = ['Cadilac', 'Honda', 'Fiat', 'Hyndai', 'Jaguar', 'Dodge', 'MG', 'Mercedes', 'Opel', 'Peugeot', 'Renault', 'Rolls Royce'];
+        console.log(cars);
+
+        
+        // const showCar = car => console.log(car);
+        // const showCar = car => carsBox.innerHTML += `<h2>${car}</h2>`;
+        const showCar = car => carsBox.innerHTML += `<option>${car}</option>`;
+
+
+        cars.forEach(showCar)
+        
+        // showCar(cars[0]);
+
+
+        // carsBox.innerHTML = '<h2>Maged</h2>';
+        // carsBox.innerHTML += '<h2>Mohamed</h2>';
+        // carsBox.innerHTML += '<h2>Momen</h2>';
+        
+       
+    </script>
+    
+</body>
+</html>

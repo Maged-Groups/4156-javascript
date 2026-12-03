@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+
+<body>
+    <script>
+        const cars = [];
+
+        // Push => Add to the end of the array, and return the new length of the array
+        let result = cars.push('Jaguar');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.push('Fiat');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        // Unshift => Add to the begaining of the array, and return the new length of the array
+        result = cars.unshift('Cadilac');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.push('Toyota', 'Ferarri');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.unshift('BMW', 'Mercedes');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        // Shift => Remove first item, and return the removed item
+        result = cars.shift();
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        // Shift => Remove last item, and return the removed item
+        result = cars.pop();
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        // splice => Add/remove/replace in the array. nad returns the removed items as an array
+        result = cars.splice(3, 2);
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.splice(2, 0, 'MG', 'Peugeot', 'Chevorlet');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.splice(4, 1, 'Renault', 'Honda', 'Hyndai', 'Opel');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.slice(2, 5);
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        result = cars.sort();
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+        cars.push('Rolls Royce');
+        console.log(cars);
+        console.log(result);
+        console.log('---------------------');
+
+
+    </script>
+</body>
+
+</html>
