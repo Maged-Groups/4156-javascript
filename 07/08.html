@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ternary Operator</title>
+</head>
+
+<body>
+
+    <div id="resultBox"></div>
+
+    <script>
+        'use strict';
+
+        // debugger
+
+        const price = 10300;
+
+
+        const showExpensiveMsg = () => {
+            resultBox.innerText = 'This is Expensive Price';
+        }
+
+        const showCheapMsg = () => {
+            resultBox.innerText = 'This is Cheap Price';
+        }
+
+        // resultBox.innerText = price > 500 ? showExpensiveMsg(): 'Cheap';
+        price > 500 ? showExpensiveMsg() : showCheapMsg();
+
+
+    </script>
+</body>
+
+</html>

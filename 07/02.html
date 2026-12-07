@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+
+<body>
+
+    <div id="carsContainer"></div>
+
+    <script>
+        'use strict';
+        const cars = ['Ferrari', 'Jaguar', 'Fiat', 'BMW'];
+
+        // console.log(cars[0])
+        // console.log(cars[1])
+        // console.log(cars[2])
+        // console.log(cars[3])
+
+        // for (let i = 0; i < cars.length; i++) {
+        //     console.log(cars[i]);
+        //     document.getElementById('cars').innerHTML += '<p>' + cars[i] + '</p>'
+        // }
+
+        // cars.forEach(car => console.log(car));
+        cars.forEach(car => carsContainer.innerHTML += `<p>${car}</p>`);
+    </script>
+</body>
+
+</html>

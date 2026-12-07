@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ternary Operator</title>
+</head>
+
+<body>
+
+    You Have: <span id="userMoney">0</span>
+    <hr />
+    Mobile Price: <span id="mobilePriceBox">0</span>
+    <hr />
+    Message: <span id="msgBox"></span>
+
+    <script>
+
+        const mobilePrice = 100000;
+
+        const myMoney = 50000;
+
+
+
+        userMoney.innerText = myMoney;
+        mobilePriceBox.innerText = mobilePrice;
+
+        const msg = myMoney >= mobilePrice ? 'You can buy it' : 'You are too poor';
+        msgBox.innerText = msg;
+
+
+        // console.log(myMoney >= mobilePrice)
+
+
+
+    </script>
+
+</body>
+
+</html>
