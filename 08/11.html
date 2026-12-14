@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Objects</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        const user = {
+            title: 'Front End Web Developer',
+            department: 'Web development Department',
+            Location: 'Alexandria',
+            office: 'Roushdi',
+            firstName: 'Ali',
+            lastName: 'Ahmed',
+        }
+
+
+        // console.log(user.title);
+        // console.log(user['title']);
+
+        for (let key in user) {
+            console.log(key);
+            // console.log(user);
+            console.log('user[key]: ', user[key]);
+            console.log('-------------------')
+        }
+    </script>
+
+
+</body>
+
+</html>

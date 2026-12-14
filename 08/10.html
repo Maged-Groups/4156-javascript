@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Objects</title>
+</head>
+<body>
+    
+    <script>
+
+        const user1 = {
+            title: 'Front End Web Developer',
+            department: 'Web development Department',
+            Location: 'Alexandria',
+            office: 'Roushdi',
+            firstName: 'Ali',
+            lastName: 'Ahmed',
+        }
+ 
+        console.log('user1', user1);
+
+        // Clone User 1 "Shallow Copy"
+        const user2 = user1;
+        
+        console.log('user2', user2);
+        
+        // Modify User 2
+        user2.firstName = 'Mona';
+        user2.lastName = 'Ragab';
+        console.log('user2', user2);
+
+
+        console.log('user1', user1);
+        
+        user1.Location = 'Cairo'
+        console.log('user1', user1);
+        console.log('user2', user2);
+        
+        
+        // Deep Clone
+        const user3 = structuredClone(user1);
+        console.log('user3', user3);
+        user3.firstName = 'Kamal'
+        console.log('user3', user3);
+        console.log('user1', user1);
+        
+        user1.lastName = 'Hany'
+        console.log('user1', user1);
+        console.log('user2', user2);
+        console.log('user3', user3);
+
+    </script>
+</body>
+</html>

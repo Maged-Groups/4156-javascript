@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditions</title>
+
+    <style>
+        #circleScore {
+            width: 64px;
+            aspect-ratio: 1;
+
+            border-radius: 50%;
+            border: solid;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="circleScore"></div>
+
+    <script>
+
+        'use strict';
+
+        const score = 55;
+        let grade = '';
+
+        // Get student grade
+        /*
+        90+ | A+
+        80+ | A
+        70+ | A-
+        60+ | B
+        50+ | C
+        <50 | F
+        */
+
+        // const grade = score >= 90 ?
+        //     'A+' : score >= 80 ?
+        //         'A' : score >= 70 ?
+        //             'A-' : score >= 60 ?
+        //                 'B' : score >= 50 ?
+        //                     'C' : 'F';
+
+        // if (score >= 90) {
+        //     grade = 'A+';
+        // } else if (score >= 80) {
+        //     grade = 'A';
+        // } else if (score >= 70) {
+        //     grade = 'A-'
+        // } else if (score >= 60) {
+        //     grade = 'B'
+        // } else if (score >= 50) {
+        //     grade = 'C'
+        // } else {
+        //     grade = 'F'
+        // }
+
+        if (score >= 90) grade = 'A+';
+        else if (score >= 80) grade = 'A';
+        else if (score >= 70) grade = 'A-'
+        else if (score >= 60) grade = 'B'
+        else if (score >= 50) grade = 'C'
+        else grade = 'F'
+
+
+        circleScore.innerText = grade;
+        console.log(grade)
+
+    </script>
+
+</body>
+
+</html>

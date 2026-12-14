@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Case</title>
+</head>
+
+<body>
+    <script>
+        const dayEn = 'Monday';
+        let dayAr = '';
+
+        // if (dayEn === 'Saturday') {
+        //     dayAr = 'السبت';
+        // } else if (dayEn ==='Sunday'){
+        //     dayAr = 'الأحد';
+        // }else if (dayEn ==='Monday'){
+        //     dayAr = 'الإثنين';
+        // }else if (dayEn ==='Tuesday'){
+        //     dayAr = 'الثلاثاء';
+        // }else if (dayEn ==='Wednesday'){
+        //     dayAr = 'ألاربعاء';
+        // }else if (dayEn ==='Thursday'){
+        //     dayAr = 'الخميس';
+        // }else if (dayEn ==='friday'){
+        //     dayAr = 'الجمعة';
+        // } else {
+        //     dayAr = 'أسم اليوم غير صحيح'
+        // }
+
+        debugger
+
+        switch (dayEn) {
+            case 'Saturday':
+                dayAr = 'السبت';
+                break;
+
+            case 'Sunday':
+                dayAr = 'الإحد';
+                break;
+
+            case 'Monday':
+                dayAr = 'اللإثنين';
+                break;
+
+            case 'Tuesday':
+                dayAr = 'الثلاثاء';
+                break;
+
+            case 'Wednesday':
+                dayAr = 'الاربعاء';
+                break;
+
+            case 'Thursday':
+                dayAr = 'الخميس';
+                break;
+
+            case 'Friday':
+                dayAr = 'الجمعة';
+                break;
+
+            default:
+                dayAr = 'أسم اليوم غير صحيح'
+
+        }
+
+        console.log(dayEn, dayAr)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Objects</title>
+</head>
+
+<body>
+
+    <script>
+        const user = {
+            firstName: 'Mohamed',
+            lastName: 'Roushdi',
+            age: 55,
+            weight: 75,
+            iq: 110,
+            'married': true,
+            kids: 5,
+            'has-a-car': false,
+            born: 'Cairo',
+            'best hestorical person': 'Mostafa Kamel',
+            address: {
+                city: 'Alex',
+                street: 'Syria',
+                'building no': 120,
+                country: 'Egypt',
+                latlnog: [31.21, 10.21585]
+            },
+            teach: () => console.log('Start teaching.....'),
+            speak: function () { console.log('Speaking....') }
+        };
+
+        console.log(user); // Object
+        console.log(user.married); // Object.property
+        console.log(user.address); // Object.sub-object
+        console.log(user.teach()); // Object.method
+        console.log(user.speak()); // Object.method
+
+        // console.log(user.firstName);
+        console.log(user.address.country);
+        console.log(user.address.street);
+        console.log(user.address.latlnog);
+        console.log(user.address.latlnog[0]);
+        console.log(user.address.latlnog[1]);
+        // console.log(user['kids']);
+        // console.log(user['has-a-car']);
+
+
+        console.log(Object.keys(user));
+        console.log(Object.values(user));
+        console.log(Object.entries(user));
+
+    </script>
+
+</body>
+
+</html>

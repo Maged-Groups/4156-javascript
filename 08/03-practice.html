@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Condition</title>
+</head>
+
+<body>
+
+    <script>
+
+        const today = 'Saturday';
+
+        let msg = '';
+
+        /**
+         * If the day is Friday or Saturday => the message will be "Happy weekend"
+         * If the day is Sunday - Monday - Tuesday - Wednesday - Thursday => the message will be "Enjoy you life"
+         * If the day is not in the week names => the message will be "Not a valid day name"
+         * 
+        */
+
+        // if (today === 'Saturday') {
+        //     msg = 'Happy weekend';
+        // } else if (today === 'Friday') {
+        //     msg = 'Happy weekend';
+        // } else if (today === 'Sunday') {
+        //     msg = 'Enjoy you life';
+        // } else if (today === 'Monday') {
+        //     msg = 'Enjoy you life';
+        // } else if (today === 'Tuesday') {
+        //     msg = 'Enjoy you life';
+        // } else if (today === 'Wednesday') {
+        //     msg = 'Enjoy you life';
+        // } else if (today === 'Thursday') {
+        //     msg = 'Enjoy you life';
+        // } else {
+        //     msg = 'Not a valid day name'
+        // }
+
+        if (today === 'Saturday' || today === 'Friday') {
+            msg = 'Happy weekend';
+        } else if (today === 'Sunday' || today === 'Monday' || today === 'Tuesday' || today === 'Wednesday' || today === 'Thursday') {
+            msg = 'Enjoy you life';
+        } else {
+            msg = 'Not a valid day name'
+        }
+
+
+        console.log(msg)
+    </script>
+
+</body>
+
+</html>
