@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storages</title>
+</head>
+
+<body>
+
+    <script>
+
+        // Scope => Global
+        const userName = 'Maged Yaseen';
+
+        const showUserName = () => {
+            // Scope => Local
+            const userTitle = 'Full Stack Web Developer';
+            console.log(`The User Name is ${userName}`);
+            console.log(`The User Title is ${userTitle}`);
+        }
+
+
+        const jobDescription = () => {
+            const userTitle = 'Mr.';
+            const userJobTitle = 'HR Manager'
+
+            console.log(`user is ${userJobTitle}, prefix: ${userTitle}`)
+        }
+
+        showUserName();
+
+        jobDescription();
+
+        console.log(`The User Name is ${userName}`);
+        // console.log(`The User Title is ${userTitle}`);
+
+
+        sessionStorage.setItem('price', '1000');
+        sessionStorage['category'] = 'headphones';
+        sessionStorage.color = 'Black';
+
+        sessionStorage.userName = 'Maged M. Yaseen'
+    </script>
+
+    <script>
+        console.log(`From the second script, the useName is: ${userName}`);
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Date</title>
+</head>
+
+<body>
+
+    <p>
+        <span>Day: </span>
+        <span id="day_box"></span>
+    </p>
+
+    <p>
+        <span>Month: </span>
+        <span id="month_box"></span>
+    </p>
+
+    <p>
+        <span>Year: </span>
+        <span id="year_box"></span>
+    </p>
+
+
+    <script>
+        // const today = Date(); // will return a timestamp as a string 
+        const today = new Date(); //  Will return a timestamp as a date object
+
+
+        const months = [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ];
+
+        console.log(today)
+        console.log(typeof today)
+        // console.log(today.slice(16,24))
+        console.log(today.getDate())
+        console.log(today.getDay())
+        console.log(today.getMonth())
+
+        const monthIndex = today.getMonth();
+        
+        console.log(months[monthIndex])
+        
+        
+        console.log(today.getTime())
+
+    </script>
+</body>
+
+</html>

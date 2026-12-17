@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Date</title>
+</head>
+
+<body>
+    <script>
+        const theDay = new Date('25 april 2021');
+        const firstDate = new Date(60000);
+
+        const todayTime = new Date().getTime();
+        const endOfYearTime = new Date('jan 01, 2027').getTime();
+
+        const diff = endOfYearTime - todayTime;
+
+        console.log(todayTime)
+        console.log(endOfYearTime)
+        console.log(diff / 24 / 60 / 60 / 1000)
+    </script>
+</body>
+
+</html>
